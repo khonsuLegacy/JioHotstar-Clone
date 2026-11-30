@@ -640,7 +640,9 @@ body {
     position: relative;
 }
 
-
+.sports .movies .slider {
+    padding-left: 10px;
+}
 
 .sport{
     width: 340px;
